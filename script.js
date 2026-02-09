@@ -3,10 +3,10 @@
 // Update the text content of the <h1>
 myHeading.textContent = "Hello world!";*/
 
-let p = {name:"anmol"}
+let p = {name:"anmol-dev"}
 let q=p;
 
-p.name='tanvi'
+p.name='shagun-dev'
 
 console.log(p)
 console.log(q)
