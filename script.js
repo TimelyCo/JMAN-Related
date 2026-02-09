@@ -7,6 +7,10 @@ let p = {name:"anmol-main"}
 let q=p;
 
 p.name='shagun-main'
+let p = {name:"anmol-dev"}
+let q=p;
+
+p.name='shagun-dev'
 
 console.log(p)
 console.log(q)
